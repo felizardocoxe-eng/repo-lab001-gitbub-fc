@@ -9,6 +9,8 @@
 	2. Verificar logs em `/var/log/deploy.log`
 	3. Validar endpoints de saúde
 
+    -- teste do uso do stash--
+
 
 
 
