@@ -3,4 +3,7 @@ criacao do ficheiro
 
 criacao do ficheiro agora dentro da branch features
 
+
+01: modificacao feita dentro da branch feature para testar PR
+
 02: adicao de testo na branch dev, segundo PR e sera o primeiro ser aprovado
