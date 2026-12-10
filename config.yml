@@ -1,4 +1,4 @@
 configuracoes de Emergencias 
 emergency_mode: true
 max_retries: 5
-timeout: 35 
+timeout: 30 
